@@ -1,4 +1,5 @@
 ## Overview : Lambda Calculus
+GitHub Classroom: https://classroom.github.com/classrooms/55762763-ucsc-cse-114a/assignments/hw0
 
 The objective of this assignment is for you to understand
 the **lambda-calculus**, and the notion of computation-by-substitution
