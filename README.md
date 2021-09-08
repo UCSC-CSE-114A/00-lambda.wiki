@@ -1,3 +1,6 @@
+## Submission Instructions
+To submit your code, commit and push your repository to GitHub. To see the output of the auto-grader tests, click 'Pull Requests' and select Feedback. You can see the output of the tests under the Checks tab.
+
 ## Overview : Lambda Calculus
 GitHub Classroom URL: https://classroom.github.com/classrooms/55762763-ucsc-cse-114a/assignments/hw0
 
@@ -57,12 +60,6 @@ OVERALL SCORE = ... / ...
 The other lines will give you a readout for each test.
 You are encouraged to try to understand the testing code,
 but you will not be graded on this.
-
-## Submission Instructions
-
-To submit your code, commit and push your repository to GitHub.  To see the 
-output of the auto-grader tests, click 'Pull Requests' and select Feedback.  
-You can see the output of the tests under the Checks tab.
 
 **REMARK**: For problems 1 and 2, when using `=d>`, you don't need to unfold
 every definition. It is often easier to keep some definitions folded until
