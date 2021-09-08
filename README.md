@@ -2,7 +2,6 @@
 To submit your code, commit and push your repository to GitHub. To see the output of the auto-grader tests, click 'Pull Requests' and select Feedback. You can see the output of the tests under the Checks tab.
 
 ## Overview : Lambda Calculus
-GitHub Classroom URL: https://classroom.github.com/classrooms/55762763-ucsc-cse-114a/assignments/hw0
 
 The objective of this assignment is for you to understand
 the **lambda-calculus**, and the notion of computation-by-substitution
