@@ -124,6 +124,10 @@ definitions for `SKIP1`, `DECR`, `SUB`, `ISZ` and `EQL`.
 If you modify **any other** other part of the file
 you will get 0 points for the assignment.
 
+**PRO TIP:** To test your definitions incrementally, replace `undefined` in the
+definitions of `SKIP1`, `DECR`, `SUB`, `ISZ` and `EQL` with any syntactically valid lambda calc term. This 
+should allow ELSA to parse the file so you can get results for the cases you are working on.
+
 ### Part (a) (30 points)
 
 Replace the definition of `SKIP1` with a suitable
