@@ -142,11 +142,11 @@ term) so that the below reductions are valid.
 ```haskell
 eval skip1_false :
   SKIP1 INCR (PAIR FALSE ZERO)
-  =~> (\b -> b TRUE ZERO)         --  PAIR TRUE ZERO
+  =~> (\b -> b TRUE ZERO)         --  PAIR TRUE ZERO :: No skip yet, so skip application here.
 
 eval skip1_true_zero :
   SKIP1 INCR (PAIR TRUE ZERO)
-  =~> (\b -> b TRUE ONE)          -- PAIR TRUE ONE
+  =~> (\b -> b TRUE ONE)          -- PAIR TRUE ONE :: Skip happened already, so apply INCR to ZERO
 
 eval skip1_true_one :
   SKIP1 INCR (PAIR TRUE ONE)
