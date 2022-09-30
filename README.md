@@ -132,10 +132,13 @@ should allow ELSA to parse the file so you can get results for the cases you are
 
 ### Part (a) (30 points)
 
+
+`SKIP1` takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet. `SKIP1` returns a pair `p'` where the right-hand side of `p'` equals `f` applied to the right-hand side of `p`, but only if the left-hand item of `p` is TRUE, indicating an application of `f` has already been skipped.
+
 Replace the definition of `SKIP1` with a suitable
 lambda-term (i.e. replace `undefined` with a suitable
-term) so that the following reductions are valid:
-
+term) so that the below reductions are valid.
+ 
 ```haskell
 eval skip1_false :
   SKIP1 INCR (PAIR FALSE ZERO)
