@@ -150,7 +150,7 @@ eval skip1_true_zero :
 
 eval skip1_true_one :
   SKIP1 INCR (PAIR TRUE ONE)
-  =~> (\b -> b TRUE TWO)          -- PAIR TRUE TWO
+  =~> (\b -> b TRUE TWO)          -- PAIR TRUE TWO :: Skip happened already, so apply INCR to ONE
 ```
 
 ### Part (b) (15 points)
