@@ -9,6 +9,12 @@ The objective of this assignment is for you to understand
 the **lambda-calculus**, and the notion of computation-by-substitution
 i.e. substituting equals for equals.
 
+You will write programs directly in the lambda calculus,
+and test them using an interpreter called [Elsa](https://github.com/ucsd-progsys/elsa).
+The [Elsa overview](https://github.com/ucsd-progsys/elsa#overview) is a useful reference
+for the kinds of things you can do with Elsa, which mostly break down into "define named lambda terms" (using `let`)
+and "verify lambda reductions" (using sequences of terms separated by arrows like `=b>`).
+
 The assignment is in the files:
 
 1. `tests/01_bool.lc`
@@ -17,10 +23,14 @@ The assignment is in the files:
 
 You can edit these files and then run them,
 
-* by running `$ stack exec elsa path/to/file.lc` on a unix machine (with stack installed), OR
+* by running `stack exec elsa path/to/file.lc` on a unix machine (with stack installed), OR
 * by locally installing `elsa` following [these instructions](https://github.com/ucsd-progsys/elsa#install)
+* by copying them into the [`elsa` online playground](https://elsa.goto.ucsd.edu/index.html) and editing them there.
 
-If you run it online, be sure to **copy back the result**
+If you want to use Elsa locally, you may need to run `stack build` first
+to force Elsa to be installed on your system.
+
+If you want to use Elsa online, be sure to **copy back the result**
 into the corresponding local file before submitting.
 
 ## Assignment Testing and Evaluation
@@ -160,6 +170,16 @@ with a suitable lambda-term (i.e. replace `undefined`
 with a suitable term) so that the following reductions
 are valid:
 
+<details>
+  <summary>Hint</summary>
+
+  There are (at least) two standard ways of writing <code>DECR</code>.
+  One uses <code>SKIP1</code>, and one does not. If you get stuck figuring out one of them,
+  try to figure out the other, instead.
+
+  You only need to find one of them for this assignment.
+</details>
+
 ```haskell
 eval decr_zero :
   DECR ZERO
@@ -223,6 +243,18 @@ with a suitable lambda-term (i.e. replace
 `undefined` with a suitable term) so that
 the following reductions are valid:
 
+<details>
+  <summary>Hint 1</summary>
+  If you try to implement this recursively,
+  you'll run into a wall -- <code>EQL</code> cannot refer to itself.
+  Try to find another way to compare two numbers.
+</details>
+
+<details>
+  <summary>Hint 2</summary>
+  Can you use <code>SUB</code> in a clever way?
+</details>
+
 ```haskell
 eval eq_zero_zero :
   EQL ZERO ZERO
@@ -239,4 +271,8 @@ eval eq_one_two :
 eval eq_two_two :
   EQL TWO TWO
   =~> TRUE
+
+eval eq_two_one :
+  EQL TWO ONE
+  =~> FALSE
 ```
