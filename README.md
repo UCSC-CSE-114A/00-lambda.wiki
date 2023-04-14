@@ -1,7 +1,7 @@
 ## Submission Instructions
 To submit your code, first commit and push your repository to GitHub. To see the output of the auto-grader tests, click 'Pull Requests' and select Feedback. You can see the output of the tests under the Checks tab.
 
-**When you have completed the assignment, submit your repo to gradescope by selecting your repository and the branch containing your completed assignment. Unless you created your own branches, the branch is called 'main'**. You can access Gradescope through the Canvas assignment page.
+**When you have completed the assignment, submit your repo to Gradescope by choosing GitHub as the submission method and selecting your repository and the branch containing your completed assignment. Unless you created your own branches, the branch is called 'main'**. You can access Gradescope through the Canvas assignment page.
 
 ## Overview : Lambda Calculus
 
