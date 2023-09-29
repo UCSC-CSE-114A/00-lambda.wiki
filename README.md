@@ -23,8 +23,7 @@ The assignment is in the files:
 
 You can edit these files and then run them,
 
-* by running `stack exec elsa path/to/file.lc` on a unix machine (with stack installed), OR
-* by locally installing `elsa` following [these instructions](https://github.com/ucsd-progsys/elsa#install)
+* **(RECOMMENDED)** by running `stack exec elsa path/to/file.lc` in the hw0 repository OR
 * by copying them into the [`elsa` online playground](https://elsa.goto.ucsd.edu/index.html) and editing them there.
 
 If you want to use Elsa locally, you may need to run `stack build` first
