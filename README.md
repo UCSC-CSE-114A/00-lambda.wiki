@@ -1,4 +1,4 @@
-# Assignment 0: Lambda Calculus (140 points)
+# Assignment 0: Lambda Calculus (145 points)
 
 ## Submission Instructions
 
@@ -249,7 +249,7 @@ eval isz_one :
   =~> FALSE
 ```
 
-### Part (e) (20 points)
+### Part (e) (25 points)
 
 Replace the definition of `EQL` (is-equal)
 with a suitable lambda-term (i.e., replace
