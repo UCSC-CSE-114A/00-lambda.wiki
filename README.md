@@ -234,7 +234,7 @@ eval isz_one :
 ### Part (e) (20 points)
 
 Replace the definition of `EQL` (is-equal)
-with a suitable lambda-term (i.e. replace
+with a suitable lambda-term (i.e., replace
 `undefined` with a suitable term) so that
 the following reductions are valid:
 
