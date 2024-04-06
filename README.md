@@ -4,7 +4,7 @@
 
 To submit your code, first commit and push your repository to GitHub. To see the output of the auto-grader tests, click 'Pull Requests' and select Feedback. You can see the output of the tests under the Checks tab.
 
-**The course staff will add assignment submission instructions to this wiki page as soon as the new autograding and submission system is up and running, which will be well before the submission deadline.**
+**The course staff will add additional assignment submission instructions to this wiki page as soon as the new autograding and submission system is up and running, which will be well before the submission deadline.**
 
 ## Overview
 
