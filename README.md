@@ -4,13 +4,12 @@
 
 To submit your code, first commit and push your repository to GitHub. To see the output of the auto-grader tests, click 'Pull Requests' and select Feedback. You can see the output of the tests under the Checks tab.
 
-**When you have completed the assignment, submit your repo to Gradescope by choosing GitHub as the submission method and selecting your repository and the branch containing your completed assignment. Unless you created your own branches, the branch is called 'main'**. You can access Gradescope through the Canvas assignment page.
+**The course staff will add assignment submission instructions to this wiki page as soon as the new autograding and submission system is up and running, which will be well before the submission deadline.**
 
 ## Overview
 
 The objective of this assignment is for you to understand
-the **lambda calculus**, and the notion of computation-by-substitution
-i.e. substituting equals for equals.
+the **lambda calculus**, and the notion of computation-by-substitution.
 
 You will write programs directly in the lambda calculus,
 and test them using an interpreter called [Elsa](https://github.com/ucsd-progsys/elsa).
@@ -24,12 +23,12 @@ The assignment is in the files:
 2. `tests/02_plus.lc`
 3. `tests/03_minus.lc`
 
-You can edit these files and then run them,
+You can edit these files and then run them in one of two ways:
 
-* **(RECOMMENDED)** by running `stack exec elsa path/to/file.lc` in the hw0 repository OR
+* **(RECOMMENDED)** by running `stack exec elsa path/to/file.lc` in the hw0 repository, *or*
 * by copying them into the [`elsa` online playground](https://elsa.goto.ucsd.edu/index.html) and editing them there.
 
-If you want to use Elsa locally, you may need to run `stack build` first
+If you want to use Elsa locally, you will need to run `stack build` in the assignment directory
 to force Elsa to be installed on your system.
 
 If you want to use Elsa online, be sure to **copy back the result**
@@ -43,12 +42,6 @@ All the points will be awarded automatically, by
 **evaluating your functions against a given test suite**.
 
 When you run
-
-```shell
-$ make 
-```
-
-or 
 
 ```shell
 $ stack test
@@ -68,7 +61,7 @@ K out of N tests failed
 OVERALL SCORE = ... / ...
 ```
 
-**If your output does not have one of the above your code will receive a zero**
+**If your output does not have one of the above, your code will receive a zero.**
 
 The other lines will give you a readout for each test.
 You are encouraged to try to understand the testing code,
@@ -133,14 +126,14 @@ steps needed to reduce `ADD ONE TWO` to `THREE`.
 
 ## Problem 3: `03_minus.lc`
 
-**NOTE:** You only need to write lambda-calculus
+**NOTE:** You only need to write lambda calculus
 definitions for `SKIP1`, `DECR`, `SUB`, `ISZ` and `EQL`.
 If you modify **any other** other part of the file
 you will get 0 points for the assignment.
 
 **PRO TIP:** To test your definitions incrementally, replace `undefined` in the
-definitions of `SKIP1`, `DECR`, `SUB`, `ISZ` and `EQL` with any syntactically valid lambda calc term. This 
-should allow ELSA to parse the file so you can get results for the cases you are working on.
+definitions of `SKIP1`, `DECR`, `SUB`, `ISZ` and `EQL` with any syntactically valid lambda calculus expression. This 
+should allow Elsa to parse the file so you can get results for the cases you are working on.
 
 ### Part (a) (30 points)
 
@@ -148,7 +141,7 @@ should allow ELSA to parse the file so you can get results for the cases you are
 `SKIP1` takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet. `SKIP1` returns a pair `p'` where the right-hand side of `p'` equals `f` applied to the right-hand side of `p`, but only if the left-hand item of `p` is TRUE, indicating an application of `f` has already been skipped.
 
 Replace the definition of `SKIP1` with a suitable
-lambda-term (i.e. replace `undefined` with a suitable
+lambda calculus expression (i.e., replace `undefined` with a suitable
 term) so that the below reductions are valid.
  
 ```haskell
@@ -168,7 +161,7 @@ eval skip1_true_one :
 ### Part (b) (15 points)
 
 Replace the definition of `DECR` (decrement-by-one)
-with a suitable lambda-term (i.e. replace `undefined`
+with a suitable lambda calculus expression (i.e., replace `undefined`
 with a suitable term) so that the following reductions
 are valid:
 
@@ -199,7 +192,7 @@ eval decr_two :
 ### Part (c) (20 points)
 
 Replace the definition of `SUB` (subtract) with a
-suitable lambda-term (i.e. replace `undefined`
+suitable lambda calculus expression (i.e., replace `undefined`
 with a suitable term) so that the following
 reductions are valid:
 
@@ -224,7 +217,7 @@ eval sub_two_three :
 ### Part (d) (10 points)
 
 Replace the definition of `ISZ` (is-equal-to-zero)
-with a suitable lambda-term (i.e. replace `undefined`
+with a suitable lambda calculus expression (i.e., replace `undefined`
 with a suitable term) so that the following
 reductions are valid:
 
