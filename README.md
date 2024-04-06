@@ -2,9 +2,27 @@
 
 ## Submission Instructions
 
-To submit your code, first commit and push your repository to GitHub. To see the output of the auto-grader tests, click 'Pull Requests' and select Feedback. You can see the output of the tests under the Checks tab.
+To submit your code, first commit and push your repository to GitHub.
 
-**The course staff will add additional assignment submission instructions to this wiki page as soon as the new autograding and submission system is up and running, which will be well before the submission deadline.**
+When you have completed the assignment, submit your files to Autograder using its CLI. First, install the CLI with the following command:
+
+```shell
+$ python3 -m pip install autograder-py
+```
+
+You need to have Python installed on your system to use the CLI. If you are using [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the CLI is already installed.
+
+Next, modify the `config.json` file in the root of your repository to include your email and password. `user` should be your email, and `pass` should be your password. You should have received an email with your password from `autograder@ucsc.edu`. If you have not received this email, please contact the course staff.
+
+Finally, submit your repository using the following command at the root of your repository:
+
+```shell
+$ python3 -m autograder.cli.submission.submit tests/*
+```
+
+This command will submit your code to Autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
+
+The CLI has other commands that you can use to interact with Autograder. In particular, you can run `python3 -m autograder.cli.submission.peek` to see the results of your last submission, and `python3 -m autograder.cli.submission.history` to see the results of all your submissions. Refer to the [CLI documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
 
 ## Overview
 
