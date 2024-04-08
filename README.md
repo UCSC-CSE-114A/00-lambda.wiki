@@ -10,7 +10,7 @@ When you have completed the assignment, submit your files to Autograder using it
 $ python3 -m pip install autograder-py
 ```
 
-You need to have Python installed on your system to use the CLI. If you are using [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the CLI is already installed.
+You need to have Python installed on your system to use the CLI. If you are using the [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the CLI is already installed.
 
 Next, modify the `config.json` file in the root of your repository to include your email and password. `user` should be your email, and `pass` should be your password. You should have received an email with your password from `autograder@ucsc.edu`. If you have not received this email, please contact the course staff.
 
@@ -27,7 +27,7 @@ The CLI has other commands that you can use to interact with Autograder. In part
 ## Overview
 
 The objective of this assignment is for you to understand
-the **lambda calculus**, and the notion of computation-by-substitution.
+the **lambda calculus** and the notion of computation-by-substitution.
 
 You will write programs directly in the lambda calculus,
 and test them using an interpreter called [Elsa](https://github.com/ucsd-progsys/elsa).
