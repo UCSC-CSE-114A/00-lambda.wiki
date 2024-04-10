@@ -4,6 +4,8 @@
 
 To submit your code, first commit and push your repository to GitHub.
 
+You must include at the top level of your assignment repository a file called `INTEGRITY.md` that gives credit to all sources you used while working on the assignment. So that you have an idea of the level of detail that is expected, we have provided an [example INTEGRITY.md file](https://ucsc-cse-114a.github.io/spring24/static_files/INTEGRITY.example.md). Thorough citation is the way to avoid running afoul of accusations of misconduct.
+
 When you have completed the assignment, submit your files to Autograder using its CLI. First, install the CLI with the following command:
 
 ```shell
