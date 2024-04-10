@@ -17,7 +17,7 @@ Next, modify the `config.json` file in the root of your repository to include yo
 Finally, submit your repository using the following command at the root of your repository:
 
 ```shell
-$ python3 -m autograder.cli.submission.submit tests/*
+$ python3 -m autograder.cli.submission.submit INTEGRITY.md tests/*
 ```
 
 This command will submit your code to Autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
