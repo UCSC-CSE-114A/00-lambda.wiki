@@ -149,7 +149,7 @@ should allow Elsa to parse the file so you can get results for the cases you are
 ### Part (a) (30 points)
 
 
-`SKIP1` takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet. `SKIP1` returns a pair `p'` where the right-hand side of `p'` equals `f` applied to the right-hand side of `p`, but only if the left-hand item of `p` is TRUE, indicating an application of `f` has already been skipped.
+`SKIP1` takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet. `SKIP1` returns a pair `p'` where the right-hand side of `p'` equals `f` applied to the right-hand side of `p`, but only if the left-hand item of `p` is `TRUE`, indicating an application of `f` has already been skipped.  If the left-hand item of `p` is `FALSE`, then the right-hand side of `p` should be the same as the right-hand side of the original argument `p`.
 
 Replace the definition of `SKIP1` with a suitable
 lambda calculus expression (i.e., replace `undefined` with a suitable
