@@ -103,21 +103,15 @@ last line.
 
 ### Part (a) (5 points)
 
-Complete the sequence of `=a>`, `=b>` and `=d>`
-steps needed to reduce `NOT FALSE` to `TRUE`.
-
+Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `NOT FALSE` to `TRUE`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
 
 ### Part (b) (5 points)
 
-Complete the sequence of `=a>`, `=b>` and `=d>`
-steps needed to reduce `AND FALSE TRUE` to `FALSE`.
-
+Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `AND FALSE TRUE` to `FALSE`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
 
 ### Part (c) (5 points)
 
-Complete the sequence of `=a>`, `=b>` and `=d>`
-steps needed to reduce `OR TRUE FALSE` to `TRUE`.
-
+Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `OR TRUE FALSE` to `TRUE`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
 
 ## Problem 2: `02_plus.lc`  
 
@@ -131,18 +125,15 @@ last line.
 
 ### Part (a) (10 points)
 
-Complete the sequence of `=a>`, `=b>` and `=d>`
-steps needed to reduce `SUC ONE` to `TWO`.
+Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `SUC ONE` to `TWO`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
 
 ### Part (b) (10 points)
 
-Complete the sequence of `=a>`, `=b>` and `=d>`
-steps needed to reduce `ADD ONE ZERO` to `ONE`.
+Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `ADD ONE ZERO` to `ONE`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
 
 ### Part (c) (10 points)
 
-Complete the sequence of `=a>`, `=b>` and `=d>`
-steps needed to reduce `ADD ONE TWO` to `THREE`.
+Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `ADD ONE TWO` to `THREE`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
 
 ## Problem 3: `03_minus.lc`
 
