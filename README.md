@@ -148,8 +148,18 @@ should allow Elsa to parse the file so you can get results for the cases you are
 
 ### Part (a) (30 points)
 
+`SKIP1` takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet, and the right-hand item in `p` is some lambda calculus expression `expr`.
 
-`SKIP1` takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet. `SKIP1` returns a pair `p'` where the right-hand side of `p'` equals `f` applied to the right-hand item of `p`, but only if the left-hand item of `p` is `TRUE`, indicating an application of `f` has already been skipped.  If the left-hand item of `p` is `FALSE`, then the right-hand item of the returned pair `p'` should be the same as the right-hand item of the original argument `p`.
+`SKIP1` returns a pair `p'`, with the following characteristics:
+  * If the left-hand item of the original pair `p` is `TRUE`, indicating that an application of `f` has already been "skipped", the right-hand side of `p'` should be `f` applied to the expression `expr`.
+  * If the left-hand item of the original pair `p` is `FALSE`, indicating that an application of `f` has *not* yet been "skipped", then the right-hand side of `p'` should just be `expr` -- in other words, you will *skip* the application of `f` to `expr`.
+  * The left-hand item of `p'` indicates whether an application of `f` has ever been "skipped", either on this call to `SKIP1` or on a previous call to `SKIP1`.
+
+<details>
+  <summary>Hint</summary>
+
+  The left-hand item of the pair returned by `SKIP1` is actually always going to be the same thing, regardless of what the arguments to `SKIP1` are.  (Think about why this is the case.)
+</details>
 
 Replace the definition of `SKIP1` with a suitable
 lambda calculus expression (i.e., replace `undefined` with a suitable
