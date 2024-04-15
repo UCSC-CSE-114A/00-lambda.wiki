@@ -67,7 +67,7 @@ When you run
 $ stack test
 ```
 
-Your last lines should have
+The output of `stack test` should include
 
 ```
 All N tests passed (...)
