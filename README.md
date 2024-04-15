@@ -137,18 +137,20 @@ Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more d
 
 ## Problem 3: `03_minus.lc`
 
+In this section, you will switch from evaluating lambda calculus expressions to *programming* in the lambda calculus.  You'll write five lambda calculus functions: `SKIP1`, `DECR`, `SUB`, `ISZ`, and `EQL`.
+
 **NOTE:** You only need to write lambda calculus
-definitions for `SKIP1`, `DECR`, `SUB`, `ISZ` and `EQL`.
-If you modify **any other** other part of the file
+definitions for `SKIP1`, `DECR`, `SUB`, `ISZ`, and `EQL`.
+If you modify **any other** part of the file
 you will get 0 points for the assignment.
 
 **PRO TIP:** To test your definitions incrementally, replace `undefined` in the
-definitions of `SKIP1`, `DECR`, `SUB`, `ISZ` and `EQL` with any syntactically valid lambda calculus expression. This 
+definitions of `SKIP1`, `DECR`, `SUB`, `ISZ`, and `EQL` with any syntactically valid lambda calculus expression. This 
 should allow Elsa to parse the file so you can get results for the cases you are working on.
 
 ### Part (a) (30 points)
 
-`SKIP1` takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet, and the right-hand item in `p` is some lambda calculus expression `expr`.
+The `SKIP1` function takes a function `f` and a pair `p` where the left-hand item in `p` indicates whether an application of `f` has been "skipped" yet, and the right-hand item in `p` is some lambda calculus expression `expr`.
 
 `SKIP1` returns a pair `p'`, with the following characteristics:
   * If the left-hand item of the original pair `p` is `TRUE`, indicating that an application of `f` has already been "skipped", the right-hand side of `p'` should be `f` applied to the expression `expr`.
@@ -181,7 +183,9 @@ eval skip1_true_one :
 
 ### Part (b) (15 points)
 
-Replace the definition of `DECR` (decrement-by-one)
+The `DECR` function decrements a number by one.  It takes a natural number *n* (encoded as a Church numeral) and returns the natural number *n-1* (encoded as a Church numeral).  If its argument is `ZERO`, however, it just returns `ZERO`.
+
+Replace the definition of `DECR`
 with a suitable lambda calculus expression (i.e., replace `undefined`
 with a suitable term) so that the following reductions
 are valid:
@@ -212,6 +216,8 @@ eval decr_two :
 
 ### Part (c) (20 points)
 
+The `SUB` function implements subtraction on natural numbers.  It takes two arguments, natural numbers *n* and *m*, encoded as Church numerals, and returns the number *n-m* as a Church numera.  If *n-m* would be less than 0, then `SUB` just returns `ZERO`.
+
 Replace the definition of `SUB` (subtract) with a
 suitable lambda calculus expression (i.e., replace `undefined`
 with a suitable term) so that the following
@@ -237,6 +243,8 @@ eval sub_two_three :
 
 ### Part (d) (10 points)
 
+The `ISZ` function takes a lambda calculus expression *expr* as its argument, and returns `TRUE` if *expr* evaluates to `ZERO` and `FALSE` otherwise.
+
 Replace the definition of `ISZ` (is-equal-to-zero)
 with a suitable lambda calculus expression (i.e., replace `undefined`
 with a suitable term) so that the following
@@ -253,6 +261,8 @@ eval isz_one :
 ```
 
 ### Part (e) (25 points)
+
+The `EQL` function takes two natural numbers *n* and *m* encoded as Church numerals, and returns `TRUE` if *n = m* and `FALSE` otherwise.
 
 Replace the definition of `EQL` (is-equal)
 with a suitable lambda-term (i.e., replace
