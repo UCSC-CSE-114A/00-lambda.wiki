@@ -216,7 +216,7 @@ eval decr_two :
 
 ### Part (c) (20 points)
 
-The `SUB` function implements subtraction on natural numbers.  It takes two arguments, natural numbers *n* and *m*, encoded as Church numerals, and returns the number *n-m* as a Church numera.  If *n-m* would be less than 0, then `SUB` just returns `ZERO`.
+The `SUB` function implements subtraction on natural numbers.  It takes two arguments, natural numbers *n* and *m*, encoded as Church numerals, and returns the number *n-m* as a Church numeral.  If *n-m* would be less than 0, then `SUB` just returns `ZERO`.
 
 Replace the definition of `SUB` (subtract) with a
 suitable lambda calculus expression (i.e., replace `undefined`
