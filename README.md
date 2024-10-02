@@ -9,7 +9,7 @@ You must include at the top level of your assignment repository a file called `I
 When you have completed the assignment, submit your files to Autograder using its CLI. First, install the CLI with the following command:
 
 ```shell
-$ python3 -m pip install autograder-py
+$ python3 -m pip install -U autograder-py
 ```
 
 You need to have Python installed on your system to use the CLI. If you are using the [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the CLI is already installed.
@@ -19,12 +19,12 @@ Next, modify the `config.json` file in the root of your repository to include yo
 Finally, submit your repository using the following command at the root of your repository:
 
 ```shell
-$ python3 -m autograder.cli.submission.submit INTEGRITY.md tests/*
+$ python3 -m autograder.run.submit INTEGRITY.md tests/*
 ```
 
 This command will submit your code to Autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
 
-The CLI has other commands that you can use to interact with Autograder. In particular, you can run `python3 -m autograder.cli.submission.peek` to see the results of your last submission, and `python3 -m autograder.cli.submission.history` to see the results of all your submissions. Refer to the [CLI documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
+The CLI has other commands that you can use to interact with Autograder. In particular, you can run `python3 -m autograder.run.peek` to see the results of your last submission, and `python3 -m autograder.run.history` to see the results of all your submissions. Refer to the [CLI documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
 
 ## Overview
 
