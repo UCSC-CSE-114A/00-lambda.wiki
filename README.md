@@ -6,7 +6,7 @@ To submit your code, first commit and push your repository to GitHub.
 
 You must include at the top level of your assignment repository a file called `INTEGRITY.md` that gives credit to all sources you used while working on the assignment. So that you have an idea of the level of detail that is expected, we have provided an [example `INTEGRITY.md` file](https://ucsc-cse-114a.github.io/spring24/static_files/INTEGRITY.example.md). Thorough citation is the way to avoid running afoul of accusations of misconduct.
 
-When you have completed the assignment, submit your files to Autograder using its CLI. First, install the CLI with the following command:
+When you have completed the assignment, submit your files to the autograder using its command-line interface (CLI). First, install the CLI with the following command:
 
 ```shell
 $ python3 -m pip install -U autograder-py
@@ -22,9 +22,9 @@ Finally, submit your repository using the following command at the root of your 
 $ python3 -m autograder.run.submit INTEGRITY.md tests/*
 ```
 
-This command will submit your code to Autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
+This command will submit your code to the autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
 
-The CLI has other commands that you can use to interact with Autograder. In particular, you can run `python3 -m autograder.run.peek` to see the results of your last submission, and `python3 -m autograder.run.history` to see the results of all your submissions. Refer to the [CLI documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
+The CLI has other commands that you can use to interact with the autograder. In particular, you can run `python3 -m autograder.run.peek` to see the results of your last submission, and `python3 -m autograder.run.history` to see the results of all your submissions. Refer to the [CLI documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
 
 ## Overview
 
