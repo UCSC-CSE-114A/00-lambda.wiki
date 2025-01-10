@@ -45,11 +45,10 @@ The assignment is in the files:
 
 You can edit these files and then run them in one of two ways:
 
-* **(RECOMMENDED)** by running `stack exec elsa <path>` in the hw0 repository, where `<path>` is the path to the relevant file listed above (e.g., `stack exec elsa tests/01_bool.lc` if you are at the top level of the assignment directory).
+* **(RECOMMENDED)** by running `stack exec elsa <path>` at the command line in the hw0 repository, where `<path>` is the path to the relevant file listed above (e.g., `stack exec elsa tests/01_bool.lc` if you are at the top level of the assignment directory).
 * by copying them into the [`elsa` online playground](https://elsa.goto.ucsd.edu/index.html) and editing them there.
 
-If you want to use Elsa locally, you will need to run `stack build` in the assignment directory
-to force Elsa to be installed on your system.
+If you want to use Elsa locally, you will need to have first run `stack build` in the assignment directory to force Elsa to be installed on your system.
 
 If you want to use Elsa online, be sure to **copy back the result**
 into the corresponding local file before submitting.
