@@ -14,7 +14,7 @@ $ python3 -m pip install -U autograder-py
 
 You need to have Python installed on your system to use the CLI. If you are using the [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the CLI is already installed.
 
-Next, modify the `config.json` file in the root of your repository to include your email and password. `user` should be your email, and `pass` should be your password. You should have received an email with your password from `autograder@ucsc.edu`. If you have not received this email, please contact the course staff.
+To submit code to the autograder, you will need to specify some configuration settings, including a course ID and your autograder username and password -- see the Canvas assignment description for more information about this. You should have received an email with your password from `autograder@ucsc.edu`. If you have not received this email, please contact the course staff.
 
 Finally, submit your repository using the following command at the root of your repository:
 
