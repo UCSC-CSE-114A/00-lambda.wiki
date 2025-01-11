@@ -14,13 +14,19 @@ $ python3 -m pip install -U autograder-py
 
 You need to have Python installed on your system to use the CLI. If you are using the [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the CLI is already installed.
 
-To submit code to the autograder, you will need to specify some configuration settings, including a course ID and your autograder username and password -- see the Canvas assignment description for more information about this. You should have received an email with your password from `autograder@ucsc.edu`. If you have not received this email, please contact the course staff.
+To submit code to the autograder, you will need to specify some configuration settings at the command line.
 
-Finally, submit your repository using the following command at the root of your repository:
+Submit your code by running the following command from the command line when at the top level of your repository:
 
 ```shell
-$ python3 -m autograder.run.submit INTEGRITY.md tests/*
+$ python3 -m autograder.run.submit INTEGRITY.md tests/* --user <email> --pass <password> --course <course>
 ```
+
+where
+
+  * `<email>` is your UCSC email address;
+  * `<pass>` is your autograder password (*not* your UCSC Blue or Gold password -- this password is specific to the autograder and you should receive an email with your own password);
+  * and `<course>` is an identifier specifying your course and section, which you can find on the Canvas assignment description for this assignment.
 
 This command will submit your code to the autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
 
