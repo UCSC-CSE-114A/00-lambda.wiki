@@ -32,9 +32,9 @@ where
   * `<pass>` is your autograder password (*not* your UCSC Blue or Gold password -- your autograder password is specific to the autograder, and you should receive an email with your own password);
   * and `<course>` is an identifier specific to this course and section, which you can find on the Canvas assignment description for this assignment.
 
-Runnign this command will submit your code to the autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
+Running this command will submit your code to the autograder for evaluation and print out the results. Have patience -- it might take a minute or two to see output from the autograder. You can submit as many times as you like before the deadline, and only the last submission will be counted.
 
-The CLI has other commands that you can use to interact with the autograder. In particular, you can run `python3 -m autograder.run.peek` to see the results of your last submission, and `python3 -m autograder.run.history` to see the results of all your submissions. Refer to the [CLI documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
+The autograder client has other commands that you can use to interact with the autograder. In particular, you can run `python3 -m autograder.run.peek` to see the results of your last submission, and `python3 -m autograder.run.history` to see the results of all your submissions. Refer to the [autograder client documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
 
 ## Overview
 
