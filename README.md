@@ -6,13 +6,17 @@ To submit your code, first commit and push your repository to GitHub.
 
 You must include at the top level of your assignment repository a file called `INTEGRITY.md` that gives credit to all sources you used while working on the assignment. So that you have an idea of the level of detail that is expected, we have provided an [example `INTEGRITY.md` file](https://ucsc-cse-114a.github.io/winter25-02/static_files/INTEGRITY.example.md). Thorough citation is the way to avoid running afoul of accusations of misconduct.
 
-When you have completed the assignment, submit your files to the autograder using its command-line interface (CLI). First, install the CLI with the following command:
+When you have completed the assignment, submit your files to the autograder using `autograder-py`, which is the autograder's command-line client program (or "autograder client" for short).
+
+You may already have the autograder client installed if you've used it in other classes.  If not, install it by running the following command from the command line:
 
 ```shell
-$ python3 -m pip install -U autograder-py
+$ pip3 install autograder-py
 ```
 
-You need to have Python installed on your system to use the CLI. If you are using the [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the CLI is already installed.
+(The `$` above is not part of the command; it just indicates that the command should be run at the command line.  We use this same convention throughout this assignment description.)
+
+You need to have Python installed on your system to use the autograder client. If you are using the [CSE 114A Dev Container](https://github.com/UCSC-CSE-114A/cs114a-devcontainer), the autograder client is already installed.
 
 To submit code to the autograder, you will need to specify some configuration settings at the command line.
 
@@ -25,10 +29,10 @@ $ python3 -m autograder.run.submit INTEGRITY.md tests/* --user <email> --pass <p
 where
 
   * `<email>` is your UCSC email address;
-  * `<pass>` is your autograder password (*not* your UCSC Blue or Gold password -- this password is specific to the autograder and you should receive an email with your own password);
-  * and `<course>` is an identifier specifying your course and section, which you can find on the Canvas assignment description for this assignment.
+  * `<pass>` is your autograder password (*not* your UCSC Blue or Gold password -- your autograder password is specific to the autograder, and you should receive an email with your own password);
+  * and `<course>` is an identifier specific to this course and section, which you can find on the Canvas assignment description for this assignment.
 
-This command will submit your code to the autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
+Runnign this command will submit your code to the autograder for evaluation and print out the results. You can submit as many times as you like before the deadline, and only the last submission will be counted.
 
 The CLI has other commands that you can use to interact with the autograder. In particular, you can run `python3 -m autograder.run.peek` to see the results of your last submission, and `python3 -m autograder.run.history` to see the results of all your submissions. Refer to the [CLI documentation](https://github.com/edulinq/autograder-py/blob/main/README.md#commands-for-students) for more information.
 
