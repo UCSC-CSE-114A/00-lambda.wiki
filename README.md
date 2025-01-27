@@ -29,7 +29,7 @@ $ python3 -m autograder.run.submit INTEGRITY.md tests/* --user <email> --pass <p
 where
 
   * `<email>` is your UCSC email address;
-  * `<pass>` is your autograder password (*not* your UCSC Blue or Gold password -- your autograder password is specific to the autograder, and you should receive an email with your own password);
+  * `<password>` is your autograder password (*not* your UCSC Blue or Gold password -- your autograder password is specific to the autograder, and you should receive an email with your own password);
   * and `<course>` is an identifier specific to this course and section, which you can find on the Canvas assignment description for this assignment.
 
 Running this command will submit your code to the autograder for evaluation and print out the results. Have patience -- it might take a minute or two to see output from the autograder. You can submit as many times as you like before the deadline, and only the last submission will be counted.
