@@ -134,7 +134,7 @@ last line.
 
 ### Part (a) (10 points)
 
-Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `SUC ONE` to `TWO`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
+Complete a sequence of `=b>` (beta-substitution) and `=d>` (expand one or more definitions) steps needed to reduce `INCR ONE` to `TWO`.  You may also use renaming steps (`=a>`) if that makes things easier for you.
 
 ### Part (b) (10 points)
 
