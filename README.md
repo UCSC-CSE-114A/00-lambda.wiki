@@ -2,7 +2,7 @@
 
 ## Submission Instructions
 
-To submit your code, first commit and push your repository to GitHub.
+To submit your code, first commit and push your repository to GitHub.  Then, submit to the autograder using the instructions below.  **It's not enough to push to GitHub -- you need to actually submit to the autograder to receive credit!**
 
 You must include at the top level of your assignment repository a file called `INTEGRITY.md` that gives credit to all sources you used while working on the assignment. So that you have an idea of the level of detail that is expected, here is an example `INTEGRITY.md`:
 
